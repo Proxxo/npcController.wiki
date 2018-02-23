@@ -1,7 +1,8 @@
-Welcome to the npcController wiki!
+# About npcController
+npcController is a plugin that enables modeling of npc quests in form of states and transitions.
 
-# Concept
-General Idea
-* Model
-* Example
-* Database
+# Development concepts
+* [[General idea|Idea]]
+* [[Model|Model]]
+* [[Example|Example]]
+* [[Database|Database]]
